@@ -1,0 +1,28 @@
+
+@font-face {
+    font-family: 'Noto Sans';
+    src: url('font/NotoSans-Regular.ttf');
+    }
+    
+@font-face {
+    font-family: 'Google Sans';
+    src: url('font/GoogleSans-Regular.ttf');
+    }
+
+h1{
+    font-family: Google Sans, sans-serif;
+    font-size: 2em;
+    color: #681c1c;
+    }
+h2{
+    font-family: Noto Sans, sans-serif;
+    font-size: 2em;
+    color: #333;
+    }
+p{
+    font-family: Noto Sans, sans-serif;
+    font-size: 1em;
+    color: #666;
+    font-weight: bold;
+    font-style: italic;
+    }

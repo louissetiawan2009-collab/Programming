@@ -1,0 +1,13 @@
+
+font.CSS
+di font family, disarankan untuk diberikan berberapa opsi font. web akan menampilkan arial mnrt contoh dibawah, kemudian jika web tidak bs menampilkan tulisan itu, diganti ke font ype setelah koma 
+
+jenis font pada HTMl bs melalui 2 cara, link ke sumber (google font -> link ke google font, kemudian diambil font yang diinginkan, lalu di copy linknya ke html) atau mengunduh fontnya (download font, kemudian di ekstrak, lalu di copy ke folder project, dan dihubungkan ke html
+atau anda bs download font type dalam bentuk zp -> extract -> cari ttf file, lalu di copy ke folder "font", dan dihubungkan ke html)
+
+color_introduction class="css"
+click the color  to change it dirctly
+
+font_local.css
+ada @fontface
+gunanya untuk menghubungkan font type yang di download ke html, agar bisa digunakan di html, dan bisa diatur style nya di css

@@ -1,0 +1,26 @@
+body{
+    /*removing the defult margin of the body element*/
+    margin : 0px;
+}
+.box{
+    width : 200px;
+    height: 200px;
+    font-size: 30px;
+    border: 5px solid black;
+    /*  u can change the margin of all the block element by changing the master here*/
+}
+#box1{
+    background-color: red;
+    margin-bottom: 50px;
+    /*u can change the distance of the box with margin-right, margin-left, margin-top, margin-bottom from other elements*/   
+}
+#box2{
+    background-color: blue; 
+    margin-left: auto;
+    /* secara otomais element berad di paing kanan dengan mode auto
+    to make the elemetn stay on the middle: 
+
+    margin: auto;
+
+    */
+}

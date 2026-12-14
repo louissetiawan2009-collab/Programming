@@ -1,0 +1,17 @@
+h1{
+    text-shadow: 5px 2px 5px red;
+}
+h2{
+    text-shadow: 5px 2px 5px red, -5px -2px 5px blue;
+}
+
+/*text-shadow: horizontal vertical blur color;
+it can be negative number
+u can add second shadow by adding comma after the first shadow, and so on.*/
+#box1{
+    width : 200px;
+    height: 200px;
+    background-color: red;
+    box-shadow: 5px 5px 5px red;
+    /*shadow box syntax is same as txt shadow but it can be used for box element*/
+}

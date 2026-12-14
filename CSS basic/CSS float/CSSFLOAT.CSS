@@ -1,0 +1,23 @@
+/* for ID, use # before the name, for class use . before the name, for element just write the name of the element*/
+body{
+border: 3px solid black;
+display :flow-root;
+/*to prevent the picture fromn overflowing the border, we can add flow-root to the body element*/
+}
+#img1{
+    float: left;
+    /*u can make the image on the most left or on the most right side of the page by using 
+    
+    float: left 
+    or
+    float: right
+    
+    */
+    margin: 20px;
+    /*float: left; = make the element float to the left side of the page, and other element will flow around it*/
+}
+#img2{
+    float: right;
+    margin: 20px;
+    /*float: right; = make the element float to the right side of the page, and other element will flow around it*/
+}

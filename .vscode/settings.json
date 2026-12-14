@@ -1,4 +1,32 @@
+
 {
-    "editor.mouseWheelZoom": true,
-    "editor.formatOnPaste": false
+    "workbench.colorTheme": "Catppuccin Macchiato",
+    "git.enableSmartCommit": true,
+    "workbench.activityBar.location": "bottom",
+    "background.enabled": true,
+
+    "background.auxiliarybar": {
+        "images": [],
+        "opacity": 0.1,
+        "size": "cover",
+        "position": "center",
+        "styles": [],
+        "interval": 0,
+        "random": false
+    },
+
+    "background.editor": {
+        "useFront": true,
+        "style": {
+            "background-position": "100% 100%",
+            "background-size": "cover",
+            "background-rotate": "180deg",
+            "opacity": 0.2
+        },
+        "images": [
+            "C:/Users/Kuroneko/Pictures/849596.png"
+        ],
+        "interval": 0,
+        "random": false
+    }
 }
