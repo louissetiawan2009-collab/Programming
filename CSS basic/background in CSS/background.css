@@ -1,0 +1,19 @@
+body{
+    background-image: url(CSSwallaperimage.png);
+    background-size : cover;
+    background-position : center;
+    background-repeat : no-repeat; 
+    background-attachment: fixed;
+
+
+    /*smaller pixel = the image wil be repeating, u can stop it by type this command
+    to center the image wallaper 
+    attachment, so it keep on the middle(or what is your position) whatever u scroll down
+    background sizecover mean it will cover whole of your screeb
+    background-size : cover ; 
+    background-repeat : no-repeat; 
+    background-position : center
+    background-attachment: fixed
+    */
+
+}

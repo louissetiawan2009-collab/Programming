@@ -1,0 +1,30 @@
+/* arsetik " * " mean all element */
+*{
+    box-sizing: border-box;
+}
+.container{
+    background-color: rgb(30, 255, 0);
+    height: 100vh;
+    /* vh = take all the height that avalible */
+}
+.box{
+    background-color: coral;
+    border : 1px solid;
+    padding: 25px;
+    height:auto;
+    width:50%;
+    float : left;
+    text-align : center;
+    max-width: 65% ;
+}
+    /*max or min width will overlapping the "width" only properties, try by removing coment below*/
+   
+    /*
+    max-width: 25% ;
+    min-width: 25% ;
+    */
+
+    /*float = supaya box bisa bersebalahan (krn kan pake div, klo defult nya gk bs sebelahan.)
+/* width = lebar dari kotaknya
+/* float tak berfungsi = kemungkinan border terlalu besar, cb di hilangkan
+/*klo km gk mw repot hitung manual proporsi border size + width agar kedua kotak bs bersebelahan, gunakan fungsi box-sizing*/

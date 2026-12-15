@@ -1,0 +1,44 @@
+div {
+    width: 500px;
+}
+#div1 {
+    border: 2px solid;
+    overflow: visible;
+    height: 75px;
+    margin-bottom: 400px;
+}
+/*overflow: visible; is default value of overflow property, it means that content will not be clipped and it will be rendered outside the element box.*/
+
+#div5 {
+    border: 5px solid;
+    overflow: clip;
+    height : 75px;
+    overflow-clip-margin: 40px;
+    margin-bottom: 100px;
+}
+    /*overflow-clip-margin = to control how much element that will overflowing outside the box*/
+
+/*overflow: clip; means that content will be clipped and no scrollbars will be provided to see the content outside the element box.*/
+
+#div2 {
+    border: 2px solid;
+    overflow: hidden;
+    height: 75px;
+    margin-bottom: 100px;
+}
+/*overflow: hidden; means that content will be clipped and no scrollbars will be provided to see the content outside the element box.*/
+
+#div3 {
+    border: 2px solid;
+    overflow: scroll;
+    height: 75px;
+    margin-bottom: 100px;
+}
+/*overflow: scroll; means that content will be clipped and scrollbars will be provided to see the content outside the element box.*/
+#div4 {
+    border: 2px solid;
+    overflow: auto;
+    height: 75px;
+    margin-bottom: 100px;
+}
+/*overflow: auto; means that content will be clipped and scrollbars will be provided to see the content outside the element box only when it is necessary.*/

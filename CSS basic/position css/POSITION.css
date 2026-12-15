@@ -1,0 +1,33 @@
+#box1{
+    width: 200px;
+    height: 200px;
+    background-color: hsl(188, 100%, 63%);
+    position: relative;
+    /*
+    position : fixed;
+    position : sticky;
+    position : static;
+
+    */
+    /*fixed = km scrol kemana pun box nya tetap diposisi yang sama
+    sticky = sangat mirip dengan fixed, bedanya klo sticky klo scrol ke atas akan ke cath up gt
+    */
+    top: 100px;
+    left: 100px;
+    /*
+    bottom : 0px
+
+    put the eleement to the most below right by this line of command
+    */
+}
+/* top = mean the element will be pushed down by 100 px*/
+/* left = mean the element will be pushed right by 100 px*/
+#box2{
+    width: 100px;
+    height: 100px;
+    background-color: hsl(0, 100%, 63%);
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    /*box 2 ancstornya adalah box 1, karena box 2 ada didalam box 1 (lihat kode HTML) sehingga box tsb acuanya adalah box ancestorya (box 1). ubah posisi box 2 didalam box 1 melalui top dan left right bottom
+}

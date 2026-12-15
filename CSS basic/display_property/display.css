@@ -1,0 +1,22 @@
+div{
+   background-color: aquamarine;
+   width: 100px ;
+   height: 100px ;
+   display : block;
+   visibility: hidden;
+   /*change the display to "none" to see what happen, the box will gone
+berbeda dengan visibility, visibility hanya membuat secara tampak hilang, namun elemennya masi ada dan hanya tak terlihat
+*/
+}
+/* take all the width, but u can change manually with height, display, width*/
+span{
+    background-color: blue;
+    width: 100px ;
+   height: 100px ;
+   display : block;
+   /* klo gk ada display ini, maka hight dan width tidak brpengaruh pada span*/
+}
+/*span only take width that needed.*/
+/*change the display to "inline" to see what happen, u will see the text will be next to th box*/
+/*change the display to "inline-block" to see what happen, u will see the text will be next to th box, but still, the box eleemnt are there*/
+
