@@ -29,5 +29,5 @@
     position: absolute;
     top: 50px;
     left: 50px;
-    /*box 2 ancstornya adalah box 1, karena box 2 ada didalam box 1 (lihat kode HTML) sehingga box tsb acuanya adalah box ancestorya (box 1). ubah posisi box 2 didalam box 1 melalui top dan left right bottom
+    /*box 2 ancstornya adalah box 1, karena box 2 ada didalam box 1 (lihat kode HTML) sehingga box tsb acuanya adalah box ancestorya (box 1). ubah posisi box 2 didalam box 1 melalui top dan left right bottom*/
 }

@@ -1,0 +1,47 @@
+h1::first-letter{
+    font-size: 2em;
+    font-style: italic;
+}
+/*2 em = 200%*/
+p::first-line{
+    background-color: hsl(60, 100%, 77%);
+}
+p::selection{
+    color: rgb(89, 255, 71);
+    background-color: hsl(0, 0%, 21%);
+}
+
+/*ketika km select text nya(contoh ketika pas mw copt paste teks), kode diatas mengubh warna dari apa yang km select
+*/
+
+#fruit li::before{
+    
+}
+
+/*
+before = 
+km bs menambahkan spt "content" didalam kurung kurawal before, maka ia akan ..
+
+menambahkan elemen didepan teks
+
+after = 
+menambahkan elemen dibelakang teks
+
+*/
+#apple::after{
+    content: "🍎";
+}
+#orange::after{
+    content: "🍊";
+}
+#banana::after{
+    content: "🍌";
+}
+
+/*removing/changing the defult bulleting symbol (marker) with code below*/
+#fruit li::marker{
+    content: "✔";
+    color: hsl(120, 100%, 64%);
+    font-size: 1.2em;
+}
+/*emojishortcut (windows) = win+;/*

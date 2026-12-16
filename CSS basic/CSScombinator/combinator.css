@@ -1,0 +1,34 @@
+#container{
+    border: 2px solid;
+}
+
+/* descendant*/ 
+/*#container p{
+    background-color: hsl(60, 100%, 70%);
+}*/
+/*hightlight paragraft ku yang ada ddidalam div (continer), so type 
+
+container, space, than p*/
+
+/*child*/
+/*#container > p{
+    background-color: hsl(60, 100%, 70%);
+}*/
+
+/*yang ketiga di sini gk masuk soalnya bkn child nya, lihat di code HTML nya, ada pembatas DIV nya)
+semua child adalah decendant, tapi blm tentu semua decendant adalah child
+*/
+
+/* general sibling*//*
+#container ~ p{
+    background-color: hsl(60, 100%, 70%);
+}*/
+/*paragraft 4 dan 5 di situ adalah child dari body, tapi diluar div utamna, mnaka mereka adalah siblings dari div container)
+lalu bagamana dengan paragraft 6 dan 7? mereka tidakterkena bold karena mereka ada didalam div yang merupakan anak dari div container*/
+
+/*adjacent sibling*/
+#container + p{
+    background-color: hsl(60, 100%, 70%);
+}
+/*yang benar benar next siblings, 1 siblings setelah container utama, tidak semua siblingsnya. hanya yang tepat setelahnya*/
+

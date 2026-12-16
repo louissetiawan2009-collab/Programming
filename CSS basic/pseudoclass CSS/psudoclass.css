@@ -1,0 +1,21 @@
+a:link{
+    color: cornflowerblue;
+
+}
+a:hover{
+    color:black;
+    font-size: 2em;
+}
+
+a:active{
+    font-size: 90px;
+    color:blueviolet;
+}
+a:visited{
+    color:grey;
+    font-size: larger;
+}
+/*
+hover = ketika pointer mengarah pada link, blm di klik 
+active = ketika link di klk*/
+/*link is a pseudoclass*/

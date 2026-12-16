@@ -1,0 +1,18 @@
+/*li:not(:hover), h3:not(:hover) {
+    background-color: darkturquoise;
+}
+
+/*not in here mean whatever that's not in that case will be executed = im not hover to the list so the code is executed)*/
+
+/*
+li:hover, h3:hover {
+    background-color: burlywood;
+}
+*/
+/*u can also make it like this*/
+li:nth-child(3n+1){
+    background-color :crimson
+}
+/*li:nth-child(){
+
+km bs ganti ganti yang ada didalam kurung setelah child dengan "odd,even, number (ike 1,2,3,4,5), 2n,3n,4n ("2n" etc mean every 2)
