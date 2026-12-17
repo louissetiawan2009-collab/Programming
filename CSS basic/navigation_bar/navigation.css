@@ -1,0 +1,38 @@
+body{
+    margin:0px
+}
+main{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+h1{
+    text-align: center;
+
+}
+/*editing the box*/
+.navbar ul{
+    list-style-type: none;
+    background-color:darkblue;
+    padding : 0;
+    margin: 0px;
+    /* Creates a Block Formatting Context (BFC) so the parent
+   contains its floated children and adjusts its height.
+   Also hides content that overflows outside the container. */
+    overflow:hidden;
+}
+
+/*editing the text*/
+.navbar a{
+    color : white;
+    text-decoration:none;
+    padding:15px;
+    display: block ;
+    text-align: center;
+}
+.navbar a:hover{
+    background-color:red;
+}
+.navbar li{
+float : left
+/*make the element go left*/
+}

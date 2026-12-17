@@ -1,0 +1,48 @@
+body{
+    margin : 0px;
+}
+main{
+    margin:20px;
+}
+header{
+    background-color:chartreuse;
+    text-align: center;
+    padding:25px
+}
+.navbar{
+    background-color: blanchedalmond;
+    height : 20px;
+
+}
+
+aside{
+    width:20%;
+    float : left;
+}
+section{
+    width: 40%;
+    float:left;
+
+}
+article{
+    width:40%;
+    float: left;
+}
+
+footer{
+    text-align: center;
+    padding: 5%;
+    display:block;
+    clear:both;
+    color:chocolate;
+    background-color:dodgerblue;
+}
+/*width maks 100%, klo mw kesamping semua maka harus dibawah width ini*/
+
+/*if useer using pone to acses these html. the site view will be broke because it's not prepared for small screen. so to counter that, u need this command*/
+@media screen and (max-width:600px){ /*this mean if the width is 600px or less than 600px)*/
+    aside, section, article{
+        width:100%;
+    }
+}
+/*u can try by make the width on you screen smaller, if the proportion change, that mean the site will be appear like that on the phone (smaller width) and on the laptop(large width, the default*/
