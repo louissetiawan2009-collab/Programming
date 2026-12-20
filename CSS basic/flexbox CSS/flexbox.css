@@ -1,0 +1,94 @@
+.continer {
+    border: 10px solid black;
+    height: 90vh;
+  /* Turns this element into a flex container so child boxes sit in a flexible layout */
+  display: flex;
+  gap : 20px;
+  /*gap is use for gicing space from each element
+  ada dua cara untuk menggunakan gap secara spesifik
+  column-gap dan row gap
+  */
+
+  /* Sets the main axis direction:
+     - row (default): left to right (horizontal)
+     - row-reverse: right to left
+     - column: top to bottom (vertical)
+     - column-reverse: bottom to top */
+  flex-direction: row; /*it can be column.
+  penyusunan elemen berjajar kebawah atau kesamping.*/
+
+
+  align-items: flex-end;
+  align-content: center ;
+  /* Aligns items along the MAIN axis (horizontal when flex-direction is row): ini berlaku individu tiap box.
+  align-content : sama dengan align items, cm dia berlaku general secara keseluruhan, tidak hanya mengaturx dan Y tiap kotaknya saja
+     - flex-start (default): packed at the start
+     - flex-end: packed at the end
+     - center: centered along the axis
+     - space-between: even gaps between boxes, first/last touch edges (1-------2--------3------4----) dengan lebar tergantung panjang ruang yang ada
+     - space-around: equal space around each box (outer edges are half-size), sama kek sopace between, cm nomor 1 dan 5 nya tidak menyentuh bagia paling ujung
+     - space-evenly: equal space between boxes and outer edges */
+/*
+     https://youtu.be/wsTv9y931o8
+     */
+  justify-content: flex-start;
+
+  /* Aligns items along the CROSS axis (vertical when flex-direction is row), mengubah sumbu Y, klo end = paling bawah, start = paling atas:
+     - stretch (default): stretches items if height is not fixed
+     - flex-start: top edge of container
+     - flex-end: bottom edge of container
+     - center: vertical middle of container
+     - baseline: aligns text baselines across boxes */
+
+  /* Rounds the corners of the container itself */
+
+  flex-wrap: wrap;
+  /*this properties, meletakan element yang "kelebihan" dari width nya, kebawahnya, kek klo tulisan tidak cukup, ditulis ke baris bawahnya gt
+  ada properties lainya seperti
+  nowrap : gk akan dietakan ke baris baru elemen barunya, jd box nya yang shrink
+  *//*
+  function below work when no wrap element
+  flex-grow: 1;         */
+  /*flex grow mean= ketika width nya di strech, elemen width masing masing akan mengikuti nya
+  /*flex-shrink: 1;
+  maksud command diatas : ketika tidkak ada wrap element, secara default akan melakukan hal diatas. jd content akan mengecil sesuai width yang ada. secara manual dapat di hilangkan, sehinggak contentyang overflow menghilang krn keluar dari width
+flex gro itu multiplier, jd ketika box 1 flex grow nya 1, sementara box 2 flex groqw nya 5, maka ketika width di strech, box 2 akan lebih melebar 5 kali bh cepat dari box 1
+  /*properties diatas berlaku juga untuk content didalam masing masing box
+  strech flex bs di stop saat mencapai titik terentu dengan 
+
+  Max-width : 300 px;  or etc
+  or 
+  min-width : 
+
+  */
+
+
+}
+
+.box {
+  width: 150px;
+  height: 150px;
+  font-size: 3em;
+  text-align: center;
+  align-content: center;
+
+  /* Note: 0 is standard for border-radius (none is usually used for border-style) */
+  border-radius: 15px;
+}
+
+#box1 {
+  background-color: coral;
+;
+}
+
+#box2 {
+  background-color: rgb(153, 201, 22);
+}
+
+#box3 {
+  background-color: rgb(11, 192, 87);
+}
+
+#box4 {
+  background-color: rgb(15, 12, 189);
+}

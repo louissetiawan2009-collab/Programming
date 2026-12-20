@@ -7,7 +7,7 @@
 
     "background.auxiliarybar": {
         "images": [],
-        "opacity": 0.1,
+        "opacity": 0.2,
         "size": "cover",
         "position": "center",
         "styles": [],
@@ -24,7 +24,7 @@
             "opacity": 0.2
         },
         "images": [
-            "C:/Users/Kuroneko/Pictures/849596.png"
+            "C:/Users/Kuroneko/Pictures/722349.png"
         ],
         "interval": 0,
         "random": false

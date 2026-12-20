@@ -1,0 +1,33 @@
+body{
+    margin:0;
+}
+#kotak1{
+    width: 250px;
+    height: 250px;
+    border : 5px solid;
+    font-size: 10em;
+    text-align: center;
+    background-color: aquamarine;
+
+    /*transform element, bs x, y, atau keduanya bersamaan
+    translateX = Menggeser nilai X
+    translateY = Menggeser nilai Y
+    translate = (x)(y) mengubah nilai  dan Y bersamaan
+    RotateX  = (X deg) 
+    Rotatey  = (y deg) 
+    Rotatez  = (z deg) 
+    ScaleX = (3) mean 300% X Scalling
+    Scaley =  (3) mean 300% y Scalling
+    scale = (x)(y)
+    skewX = (x deg)
+    skewy = (Y deg)
+    skew = (x)(y)
+    u can add the transformation together
+
+    */
+
+    /*transform: translateX(90%);*/
+    /*transform: rotateZ(50deg);*/
+    transform: skewX(45deg) translateX(90%) rotateZ(50deg);
+
+}

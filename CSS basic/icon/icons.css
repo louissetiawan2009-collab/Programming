@@ -1,0 +1,19 @@
+.icons{
+    text-align:center;
+}
+/*change the icon class
+copy the whole class, remove the space with dot
+*/
+
+.icons .fa-house{
+    color : rgb(240, 3, 3) !important;
+}
+
+.icons a:hover .fa-house{
+    color : rgb(128, 64, 64)!important;
+}
+/*dalam hyperlink, ada text decoration yang sudah include ndalam nya secara defoult (gariss bawah itu), maka hilangkan dengan berikut ini*/
+
+.icons a{
+    text-decoration : none;
+}
